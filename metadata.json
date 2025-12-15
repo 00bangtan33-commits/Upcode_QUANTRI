@@ -1,0 +1,8 @@
+{
+  "name": "Smart Image Vault",
+  "description": "A smart image repository that allows users to paste images from the clipboard, automatically categorizes them using Gemini AI, and saves them to Firebase.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
